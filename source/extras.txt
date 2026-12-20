@@ -1,0 +1,93 @@
+#library|Reading room|Who gets to look up the law?
+“The filing survives because the filer does.”
+~Brice Frillici · SEKDEK Legal manifesto
+I’m not a lawyer but I’d put myself at blue belt, working toward purple in terms of how capable I am now at civil law cases. That is probably too much credit to give myself, but who cares. That’s what AI said when I asked it to honestly describe my level. I think a person like me ought to have the same opportunity to practice law while representing myself as the law firms and lawyer people billing by the hour have while representing others. That’s a conviction. Turning it into a legal argument takes another step.
+@The spell in a form letter
+“The very act of naming and describing can influence what something is allowed to mean in our minds.”
+~Brice Frillici · The Spell of Language, May 25, 2025
+In the essay I ask what the word “artificial” makes us assume about intelligence. Now try the word “final” in an insurance email. It can make you feel as if somebody just ruled on your case. Who actually made the decision? Is it the end of one adjuster’s authority, the company’s current position or a decision governed by a specific review process?
+I can spend an afternoon getting mad at a paragraph. Or I can ask for the rule, the evidence and the date I have to act. The second thing usually takes about five minutes. If a real deadline is running, the question doesn’t stop it.
+!spell
+@Seven passages from the studio
+These are my artistic and speculative writings. The comments below show how I would test each idea in civil work. The fictional partners belong to the artwork. They have no professional role here.
+@01   Endurance leaves a record
+“As in endurance art, the act is the record. The offering is not persuasion but persistence.”
+~Brice Frillici · The Creative Legality of SEKDEK
+A reply three months later often makes sense only alongside the original request. Keep both. Persistence might mean sitting still until the date you wrote down.
+@02   Give pain a date
+“Pain is not collateral. It is evidentiary.”
+~Brice Frillici · Legal Manifesto
+That’s the artist talking. A decision-maker still needs reliable evidence. Write down the day you got halfway through a task and had to ask for help. Write down the day you could do it again.
+@03   Listen for the incantation
+“Waiver, estoppel, and laches are braided together like a threat whispered in Latin.”
+~Brice Frillici · Legal Manifesto
+Those words carry different legal tests. Ask which one is being invoked, which facts supposedly satisfy it and where the rule comes from. A list of doctrines can sound conclusive before anyone has applied one.
+@04   Make the mess useful
+“Disorder is curated. Excess is intentional. Precision emerges from attrition.”
+~Brice Frillici · Legal Manifesto
+The private folder can hold three drafts, a hundred receipts and every failed theory. The recipient needs the version you can stand behind. Keep the rest protected and preserve records that matter.
+@05   Follow the footnote
+“Read the rule, the annotation, the case, the dissent, and the footnote the dissent forgot to bury.”
+~Brice Frillici · Legal Manifesto
+A dissent can show where the argument is vulnerable. Make sure you know which opinion controls before citing a line you love.
+!art
+@06   Put the stronger claim on trial
+“These principles do not shrink in the presence of new tools”
+~Brice Frillici · AI in Law, fictional motion, page 2
+I wrote that as advocacy. Faretta concerns criminal trial self-representation under conditions. The federal statute on personal representation recognizes court rules. Neither establishes unlimited constitutional access to AI. Compare the rule for the specific court and material you plan to submit. The fictional motion is a writing exercise. Keep it out of the filing packet.
+!faretta fedlaw clark
+@07   The person and the tool
+“AI is one medium for that inquiry, and the protection belongs to the person.”
+~Brice Frillici · The Informed-Assertion Principle, third draft, November 4, 2026, page 2
+Bonus reading. My proposed principle asks whether government can target a lawful effort to understand legal rights specifically to keep someone uninformed. The paper acknowledges legitimate safety restrictions. It establishes no entitlement to operate a phone during a stop, delay an encounter, disregard instructions or substitute AI for counsel.
+Try reading the proposed holding on page 34 alongside Appendix C. Which claim became narrower after criticism? What would a real case have to prove? The article is a speculative argument, not a judicial decision or a criminal procedure lesson.
+!artWithPaper
+@A plain-language question you can use
+“Please identify the decision, the provision you relied on, the evidence you considered, what remains missing and the method and deadline for review.”
+Washington CR 8 addresses pleading. Washington’s plain-language policy addresses agencies. The federal Plain Writing Act applies to covered agency documents and limits enforcement in § 6. These examples don’t give everyone a universal right to have an opponent rewrite a letter. For a Washington claim denial or compromise offer, check the more specific explanation requirement in WAC 284-30-330(13).
+!cr8 plain pl wac
+#privacy|Privacy|Who else could read this?
+There’s a difference between keeping your evidence, sharing it with a software provider, exchanging it in discovery and putting it in a public court file. Decide which step you’re taking before you drag a document anywhere.
+@A quick check before an upload
+Keep the original untouched. Work on a duplicate. Ask what the assistant actually needs. Often a clean denial letter and one relevant policy page are enough. You don’t have to retype a file to use it.
+For a low-risk start, copy a fictional packet from Practice. For your own material, replace names with roles and remove irrelevant account numbers, claim identifiers, birth dates, addresses, signatures, third-party details and other sensitive information. Keep the key privately. Details in combination can identify someone.
+Use real redaction, then reopen the copy. Test search and text selection. Inspect comments, tracked changes, attachments and metadata. If it is still sensitive, use a fictional summary or leave it offline. Keep privileged communications, restricted documents, full medical files and other people’s records out of general-purpose AI tools absent proper authorization and safeguards.
+A black rectangle can hide a sentence and leave every word underneath it. Use a redaction tool that removes the content. Check hidden OCR text, layers, thumbnails, file names and sharing permissions. Reopen the exported copy in a different viewer and try copying the page into a plain text editor. A failed search alone proves very little.
+Before sharing, check protective orders, confidentiality duties and who owns the information. If you’re unsure, keep it offline and ask qualified counsel. Removing a name doesn’t resolve those obligations.
+@What keeping notes can do for you
+A dated diary can refresh memory, locate a witness and explain a gap in treatment. A change log can show why you corrected a number. An unedited email chain can establish exactly what was requested and what came back. Link each important note to independent support.
+@What can work against you
+An early draft may contain an inaccurate figure, an angry assumption or a theory you abandoned. A chat may repeat a hallucinated fact or expose strategy. Honesty does not automatically make a note admissible, confidential or helpful. An AI summary alone proves neither the underlying event nor the value of your time.
+@Discovery and public access
+In Washington Superior Court, CR 26 governs civil discovery. Relevant nonprivileged material may be requested, including electronic records. Protections for some litigation preparation materials depend on the facts. Don’t assume a chatbot conversation has attorney-client privilege or that every draft is disclosable. Preserve relevant originals, drafts and chats when a dispute is anticipated. If a request arrives, seek advice on scope and objections before producing or withholding sensitive records.
+Exchanging information in discovery does not by itself publish it. Filing it can make it accessible to strangers. Check GR 31, case-specific privacy rules and any court order. Ask about redaction or proper protective procedures before filing. An unpublished decision can still appear in a web search.
+!cr26 gr31 help
+@Two assistants mean two disclosures
+Review the current privacy, retention, training, sharing and deletion settings for each service and account. Send a second provider only material cleared for it. Never paste passwords, invitation links or access tokens. When a draft needs another reader, strip the identifying details once and use the same safe review copy. If you cannot share safely, verify locally or seek confidential help.
+Check who can read uploads, including workspace administrators, human reviewers, connected apps and subcontractors. Look up how long files, chats, backups and logs remain. Turning off training doesn’t necessarily stop retention. Deleting a conversation may leave copies elsewhere. Preserve records you may need to keep.
+@Where did that paste go?
+Clipboard history, shared devices and cloud sync can put yesterday’s paste on another screen. Check those settings before you copy. Use a private device and a fictional example. Don’t rely on copying a blank space to remove earlier entries. Clearing course scores leaves clipboard history alone.
+@What this edition saves
+Only ten best scores are stored locally when available, or one score in a separate lesson. There is no file upload, live AI connection, server submission or analytics in this course file. A copy button writes to your device clipboard, which may sync. Links leave the course. A website hosting this file may keep its own logs. You can clear local scores in Progress. This does not clear any provider’s records or erase your evidence.
+#about|About & disclaimer|What can be understood here
+The idea behind this course is simple. Anyone representing themselves in a civil case ought to have the same opportunity to research the law and prepare a defense as the lawyers billing by the hour on the other side.
+This material is for anyone interested in handling more of their own civil paperwork. A good place to start is the email sitting in your inbox that you’d really like to answer while you’re mad.
+The examples show how to find the missing page, check a rule, ask for a specific fix and decide whether a settlement makes sense. AI can sort the paperwork and draft a calmer reply. You decide what holds up and what leaves your inbox.
+@What the belts mean
+The author uses jiu-jitsu belts to describe his experience defending himself in civil disputes. A blue belt means he can recognize pressure, protect his position and respond with evidence. Working toward purple means learning to anticipate the other side’s next move and judge when to push back, settle or ask for help.
+The comparison came from asking AI for a candid assessment. It carries no formal rank or professional qualification. The author represents himself and is not a lawyer. Trial work, criminal defense and appellate advocacy are outside the scope of this course.
+@General education only
+SEKDEK Legal is an independent educational and conceptual art project. The law firm in the artwork is fictional. SEKDEK Legal is not a licensed law firm and offers no representation, case evaluation or personalized legal advice. Reading, purchasing or completing this course creates no attorney-client relationship, privilege or professional qualification.
+The examples are fictional composites. They demonstrate a process. They do not promise a recovery, establish that anyone violated the law or determine the value of another claim. Legal rules, deadlines, court procedures and model behavior change. Check the controlling law, policy, order, form and local requirements for your facts. You decide what you sign, send and file.
+@Help people without taking over
+Use this course for your own matter. Washington GR 24(d) addresses general information about law and legal procedures. Pointing someone to a public rule is different from deciding how it applies to their dispute.
+Permission to see a file does not authorize you to represent its owner. Keep any help strictly clerical, like scanning a page they select with permission. Don’t advise someone which claim to bring, choose or draft legal documents for them, negotiate their rights or speak for them in a proceeding. Using AI changes none of those boundaries. Refer individual questions to a qualified, authorized professional.
+@When help matters most
+If time is short, a minor or public entity is involved, an injury is serious, a release is broad or a hearing, motion or appeal is approaching, seek qualified help promptly. Consider legal aid, a court self-help center, a law library or a limited consultation on the decision with the largest consequence. This course cannot protect a deadline.
+!help gr24 upl rules
+#principle|Extra   /   AI-assisted legal writing|The Informed-Assertion Principle
+An officer asks you to put your phone down during a stop. Does it matter whether the reason is safety or keeping you from looking up your rights?
+This speculative paper, written with AI, explores that distinction. It proposes a legal argument. It establishes no right to keep using a phone during a stop.
+Tell me I’m wrong. I think some version of this argument will reach a state supreme court one day. Maybe even the U.S. Supreme Court.
+So says the guy with delusions of grandeur who uses AI for everything. :)
+~Third draft · November 4, 2026 · 52 pages

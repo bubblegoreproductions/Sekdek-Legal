@@ -1,0 +1,27 @@
+## Release checks for deadlines and local instructions
+
+Every item below needs current text, effective date, forum, triggering event, calculation method, service method, time zone, holidays, exceptions and case orders checked where relevant. A requested response date, diary entry, fictional date or diagram of an event sequence sets no statutory deadline. Negotiation does not establish an extension. Check each live docket independently.
+
+| Section | Items requiring verification |
+|---|---|
+| 01, 07 | Washington injury period of three years and conditional 90 days between commencement acts. Verify accrual, tolling, service on the required party, notices and special defendants. Check summons response dates immediately. |
+| 01, 06 | L&I wage and safety retaliation tracks, administrative filing and review periods, closure consequences and wage-release restrictions. Confirm the correct agency and any separate civil clock. |
+| 01, 02, 07, 08 | Confirm forum, venue, amount, track, department, fees, mandatory forms, filing cutoffs, signature and AI rules. GR 14 letter paper, first top margin at least three inches, remaining margins at least one inch, CR 10 and exceptions. Check King County Superior KC Script activation, enrollment, recipients and working copies separately from District Court portal registration. Check appellate account steps independently. |
+| 01, 07 | Western District of Washington removal, new case number, orders, response or remand dates, CM/ECF permissions, PACER charges, alternative filing and notices. Federal deadlines require independent federal authority. |
+| 02, Privacy | Confirm Clark District AI disclosure rule, filing-specific exhibit separation, authentication, identifiers, sealing, discovery, production, objections and preservation duties. Court access and discovery differ. |
+| 03, Reading room | GR 14.1 March 1, 2013 filing cutoff, identification and persuasive use. Check Taylor pinpoint and attorney lien procedure. Verify plain-language scope, claims explanations, Faretta and section 1654 limits. |
+| 04–06 | Check prompt accident reporting, proof of loss, policy and suit limits, demand acceptance or expiry, carrier response and explanation periods. Confirm Washington UIM insured status, limits, full-limit credit, notice, consent, opportunity to advance, prejudice, recovery rights, arbitration and release terms before settlement. No automatic payout. |
+| 06 | IFCA eligibility, prescribed written notice to insurer and commissioner at least 20 days before suit, deemed receipt three business days after mailing, mailing method, cure and limitations interaction. Confirm each trigger independently. |
+| 06, 10 | Verify lien perfection and enforcement dates, reimbursement, Medicare conditional payment, demand, appeal and repayment clocks, release effectiveness, payment and surviving obligations. |
+| 07 | Confirm CR 8, 10, 11, 12, personal injury amount omission, small claims limits, waiver, acceptance versus submission, rejection and resubmission dates. Check CR 4 initial service, proof, entity and domicile, OIC eligibility, copies and fees, later CR 5 service, response and defense waiver. |
+| 08 | King County LCR 40 routing and LCR 7 ordinary calendar. Check 4:30 p.m. cutoff and 9, 4 and 2 judicial days before consideration for moving papers, response and strict reply respectively. Verify filing and service separately, oral argument, notice, changes and exceptions. Also check diagram and quiz. |
+| 08 | Verify working copies by required service day, notice inclusion, proposed order at filing, editable format, paper filings and 500-page threshold, continuous numbering above 25 attachment pages, 4,200 and 1,750 word limits, certification and exclusions. |
+| 08 | Verify CR 56(c) 28, 11 and 5 calendar days, adjustment, trial cutoff and advance scheduling and separate motion, opposition and reply periods. Check CR 26 discovery and CR 36 general 30 days after service, initial defendant protection and court variations, extensions, objections, order entry and compliance dates. |
+| 09 | Separate policy arbitration demand, proof, selection, award and review terms from SCCAR 1.2 and King County LCAR 2.1 eligibility, case-schedule statement, 14-day own-claim objection after service and filing, appointment, disclosure and hearing dates. |
+| 09 | Confirm SCCAR 7.1 and RCW 7.06.050 nonextendable 20-day period, proof-of-service filing trigger, later fee or cost decision, party signature, filing, service, proof and failure-to-improve costs. Do not calculate from receipt alone. |
+| 10, About | Verify CR 2A, dismissal, satisfaction, registry, agency closure, enforcement and appellate review deadlines under RAP 5.2 including post-order motions. Verify GR 24(d) scope and RCW 2.48.180 before giving examples of third-party assistance. |
+| All prompts and worksheets | Verify every date supplied by an AI against the live primary source, governing agreement and docket. The prompts supply no independent legal authority. |
+
+### Gaps in the catalog
+
+Confirm the newly linked LCR 40, SCCAR 1.2 and RCW 48.22.040 against their current texts. Also obtain applicable federal and agency rules, insurer-specific documents, case orders and any applicable reimbursement or employment authority. Unused appellate entries do not constitute appellate instruction. Check the paper’s internal citations separately before relying on its arguments.
